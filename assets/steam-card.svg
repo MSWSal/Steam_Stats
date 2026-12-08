@@ -49,25 +49,25 @@
       <text x="24" y="356" class="game">Assassin&#x27;s Creed Origins</text>
       <text x="456" y="356" text-anchor="end" class="hours">39.5 hrs</text>
       <rect x="24" y="364" width="432" height="6" rx="3" class="track"/>
-      <rect x="24" y="364" width="130.0" height="6" rx="3" fill="#66c0f4"/>
+      <rect x="24" y="364" width="130.1" height="6" rx="3" fill="#66c0f4"/>
 
   <line x1="24" y1="402" x2="456" y2="402" stroke="#21262d" stroke-width="1"/>
   <text x="24" y="414" class="section">Recently Played (Last 2 Weeks)</text>
   
       <text x="24" y="432" class="game">Watch_Dogs</text>
-      <text x="456" y="432" text-anchor="end" class="hours">8.7 hrs</text>
+      <text x="456" y="432" text-anchor="end" class="hours">8.3 hrs</text>
       <rect x="24" y="440" width="432" height="6" rx="3" class="track"/>
       <rect x="24" y="440" width="432.0" height="6" rx="3" fill="#66c0f4"/>
       <text x="24" y="466" class="game">Assassin&#x27;s Creed Origins</text>
-      <text x="456" y="466" text-anchor="end" class="hours">5.2 hrs</text>
+      <text x="456" y="466" text-anchor="end" class="hours">5.3 hrs</text>
       <rect x="24" y="474" width="432" height="6" rx="3" class="track"/>
-      <rect x="24" y="474" width="259.4" height="6" rx="3" fill="#66c0f4"/>
+      <rect x="24" y="474" width="274.4" height="6" rx="3" fill="#66c0f4"/>
       <text x="24" y="500" class="game">Assassin&#x27;s Creed Brotherhood</text>
       <text x="456" y="500" text-anchor="end" class="hours">1.3 hrs</text>
       <rect x="24" y="508" width="432" height="6" rx="3" class="track"/>
-      <rect x="24" y="508" width="65.3" height="6" rx="3" fill="#66c0f4"/>
+      <rect x="24" y="508" width="68.4" height="6" rx="3" fill="#66c0f4"/>
 
-  <text x="456" y="558" text-anchor="end" class="footer">Updated 2026-12-07 21:28 UTC</text>
+  <text x="456" y="558" text-anchor="end" class="footer">Updated 2026-12-08 07:14 UTC</text>
 
   <style>
     .title { font: 600 16px -apple-system, Segoe UI, Helvetica, Arial, sans-serif; fill: #e6edf3; }

@@ -23,7 +23,7 @@
 
   <text x="24" y="148" class="stat-num">39</text>
   <text x="24" y="164" class="stat-label">Games Owned</text>
-  <text x="252" y="148" class="stat-num">699</text>
+  <text x="252" y="148" class="stat-num">703</text>
   <text x="252" y="164" class="stat-label">Lifetime Hours</text>
   <line x1="240" y1="128" x2="240" y2="168" stroke="#21262d" stroke-width="1"/>
 
@@ -62,12 +62,12 @@
       <text x="456" y="466" text-anchor="end" class="hours">20.4 hrs</text>
       <rect x="24" y="474" width="432" height="6" rx="3" class="track"/>
       <rect x="24" y="474" width="232.4" height="6" rx="3" fill="#66c0f4"/>
-      <text x="24" y="500" class="game">Assassin&#x27;s Creed Origins</text>
-      <text x="456" y="500" text-anchor="end" class="hours">3.8 hrs</text>
+      <text x="24" y="500" class="game">Lost Judgment</text>
+      <text x="456" y="500" text-anchor="end" class="hours">3.9 hrs</text>
       <rect x="24" y="508" width="432" height="6" rx="3" class="track"/>
-      <rect x="24" y="508" width="43.3" height="6" rx="3" fill="#66c0f4"/>
+      <rect x="24" y="508" width="44.1" height="6" rx="3" fill="#66c0f4"/>
 
-  <text x="456" y="558" text-anchor="end" class="footer">Updated 2026-12-24 02:52 UTC</text>
+  <text x="456" y="558" text-anchor="end" class="footer">Updated 2026-12-24 09:53 UTC</text>
 
   <style>
     .title { font: 600 16px -apple-system, Segoe UI, Helvetica, Arial, sans-serif; fill: #e6edf3; }
